@@ -32,16 +32,16 @@ Each passed a scripted source gate (`tools/source_gate.py`) and a separate pass/
 - Status: CONFIRMED; place on page: card
 - Reuters, 2026-12-05 (URL date): <https://www.reuters.com/world/africa/incumbent-barrow-seeks-third-term-gambia-votes-president-2026-12-05/>
   > Gambians vote in a presidential election on Saturday, with incumbent
-- News Central, Published 2026-12-05T08:10:26+00:00: <https://newscentraltv.com/gambians-vote-as-barrow-seeks-third-term/>
-  > Gambians cast ballots in a presidential election on Saturday, with incumbent Adama Barrow favoured to secure a third term
+- The Atlantic Digest, Saturday, 5 December 2026: <https://atlanticdigest.com/politics/gambia-presidential-election-barrow-seeks-third-term-as-1-1-million-voters-cast-marbles-in-tense-poll/>
+  > Gambians vote today in a presidential election that will decide whether President Adama Barrow wins a third five-year term
 
-## 5. USA: Fort Hood gunman's execution set for Saturday
+## 5. USA: Fort Hood gunman executed by firing squad
 
-- Status: SCHEDULED; place on page: card
-- Reuters, 2026-12-05 (URL date): <https://www.reuters.com/world/us/us-army-prepares-execute-fort-hood-shooter-nidal-hasan-2026-12-05/>
-  > The US Army prepared on Saturday for a firing squad execution of Nidal Hasan, the former Army psychiatrist who killed 13 people at Fort Hood
-- CNN, URL 2026/12/04 (US date); text says set for Saturday: <https://www.cnn.com/2026/12/04/politics/supreme-court-fort-hood-hasan>
-  > The execution of Nidal Hasan is set to go ahead on Saturday after a last-ditch bid to a district court to halt the execution
+- Status: OFFICIAL; place on page: card
+- U.S. Army, 2026-12-05: <https://www.army.mil/article/297291/army_carries_out_lawful_sentence_of_condemned_prisoner_nidal_hasan>
+  > The U.S. Army Corrections Brigade executed Condemned Prisoner Nidal Hasan, 56, of Arlington County, Virginia, by firing squad at Fort Hood, Texas, Dec. 5, 2026, in accordance with the Uniform Code of Military Justice and Army regulations. Hasan was pronounced dead at 1:17 p.m. CST.
+- CNN, 2026-12-05: <https://www.cnn.com/2026/12/05/us/fort-hood-shooter-nidal-hasan-execution-ruling?cid=external-feeds_iluminar_meta>
+  > Fort Hood shooter Nidal Hasan has been executed by a firing squad, according to Third US Army Corps Public Affairs Officer Col. Joey Payton. Hasan was pronounced dead at 1:17 p.m. CT at Fort Hood, Texas, according to a statement from Army Public Affairs.
 
 ## 6. INDIA: Spurious liquor death toll in Odisha rises to 37
 
@@ -59,37 +59,37 @@ Each passed a scripted source gate (`tools/source_gate.py`) and a separate pass/
 - Binance, 2026-12-05: <https://www.binance.com/en/support/announcement/detail/b22b2ee7892c40daa7033f7c9298955a>
   > Binance is establishing a Post-Quantum Support Program with an initial commitment of no less than US$10 million
 
-## 8. SWIMMING: Douglass sets short-course 50m freestyle record
+## 8. NIGERIA: Gunmen kill dozens in Plateau state attacks
 
 - Status: CONFIRMED; place on page: card
-- Swimming World, Published 2026-12-05T03:26:47+00:00: <https://www.swimmingworldmagazine.com/news/world-short-course-champs-day-5-prelims-leon-marchand-agostina-heim-claim-400-im-top-seeds>
-  > Kate Douglass sprinted to another short course world record, scorching a 50 free in 22.69, continuing her sensational week.
-- State of Swimming, December 05, 2026: <https://state-of-swimming.ghost.io/douglass-makes-it-wr-no23-to-break-a-snap-with-walsh-22-69/>
-  > Kate Douglass set the 23rd World record of her career (all since December 2022) in the heats of the 50m freestyle at the WaterCube this morning
+- Reuters, 2026-12-05 (URL date): <https://www.reuters.com/world/africa/least-30-killed-attacks-nigerias-plateau-state-youth-group-says-2026-12-05/>
+  > At least 30 people were killed and dozens of houses burned when armed men attacked several villages in Nigeria's central Plateau State, a youth group and the state government said on Saturday.
+- BusinessDay Nigeria, 2026-12-05T17:43:39+00:00: <https://businessday.ng/politics/article/death-toll-in-plateau-attacks-rises-to-62-as-state-suspends-political-activities/>
+  > The death toll from coordinated attacks on communities in Barkin Ladi local government area of Plateau State has risen to 62, including four security personnel.
 
-## 9. KENYA: Ruto begins a 10-day tour of Mt Kenya region
+## 9. SAUDI: Saudi-led coalition launches response after Houthi missiles target Riyadh
 
 - Status: CONFIRMED; place on page: card
+- Saudi Press Agency, 2026-12-05: <https://www.spa.gov.sa/en/N2743408>
+  > Riyadh, December 05, 2026, SPA -- Official Spokesperson for the Coalition to Support Legitimacy in Yemen Major General Turki Al-Malki stated that air defenses intercepted and destroyed a ballistic missile launched by the terrorist Houthi militia toward Riyadh Region.
+- Arab News, 2026-12-05: <https://arabnews-pk.maestronewsroom.com/saudi-arabia/coalition-launches-military-operation-against-houthis-amid-escalating-hostilities-3009058>
+  > RIYADH: The Coalition to Support Legitimacy in Yemen said on Saturday it had launched a “decisive military response” against the Iran-backed Houthis over attacks targeting civilians and civilian infrastructure in Saudi Arabia, amid escalating hostilities between the two sides.
+
+## 10. SWIMMING: Marchand and Douglass smash world records in Beijing
+
+- Status: CONFIRMED; place on page: brief
+- SwimSwam, 2026-12-05T18:30:42Z: <https://swimswam.com/2026-short-course-world-championships-day5-finals-live-recap/>
+  > Douglass fired off a huge swim of 22.65 to slice .04 off the WR she established this morning and set herself up for gold come tomorrow night's main event.
+- Flashscore, 2026-12-05T13:56:33Z: <https://www.flashscore.com/news/marchand-and-douglass-claim-dominant-victories-in-beijing-pool/dfW0iOZp/>
+  > Four-time Olympic champion Marchand destroyed the men's 400m medley world record by more than two seconds to win in a stunning 3min 52.23sec to clinch gold.
+
+## 11. KENYA: Ruto begins a 10-day tour of Mt Kenya region
+
+- Status: CONFIRMED; place on page: brief
 - Eastleigh Voice, Published 2026-12-05T09:25:00+03:00: <https://eastleighvoice.co.ke/politics/431825/ruto-begins-mt-kenya-tour-in-fresh-bid-to-win-back-support-amid-uda-exodus>
   > President William Ruto begins a 10-day tour of the Mt Kenya region today, December 5
 - Dawan Africa, Kenya, December 05, 2026: <https://www.dawan.africa/news/president-ruto-begins-10-day-mt-kenya-development-tour>
   > President William Ruto has kicked off a 10-day development tour of the Mt Kenya region, beginning in Tharaka Nithi County on Saturday.
-
-## 10. GOLF: Niemann leads Australian Open by four
-
-- Status: CONFIRMED; place on page: brief
-- Reuters, 2026-12-05 (URL date): <https://www.reuters.com/sports/golf/niemann-increases-australian-open-lead-mcillroy-cards-another-69-2026-12-05/>
-  > Joaquin Niemann stretched his lead at the Australian Open on Saturday with a five-under-par 66 at Kingston Heath
-- Sky Sports, no stamp in text; text dates the round to Saturday: <https://www.skysports.com/golf/news/13620156/rory-mcilroy-shoots-round-of-69-at-australian-open-but-falls-further-behind-leader-joaquin-niemann>
-  > He led by a stroke after 36 holes and increased that to four on Saturday with a hot putter.
-
-## 11. CRICKET: Victoria beat Queensland by an innings
-
-- Status: CONFIRMED; place on page: brief
-- cricket.com.au, Published 2026-12-05T06:11:00Z: <https://www.cricket.com.au/news/4619195>
-  > The Bulls lost 14-163 on Saturday, after resuming their first innings on 6-98, then being forced to follow-on.
-- ESPNcricinfo, Published 2026-12-05T07:19:00Z: <https://www.cricinfo.com/series/sheffield-shield-2026-27-1544841/victoria-vs-queensland-17th-match-1544880/match-report-3>
-  > beat Queensland 135 (Murphy 3-25, Perry 3-29) and 126 (Murphy 4-32) by an innings and 118 runs
 
 ## 12. K LEAGUE: Daegu FC win promotion to K League 1
 
@@ -99,27 +99,36 @@ Each passed a scripted source gate (`tools/source_gate.py`) and a separate pass/
 - Sports Chosun, 2026-12-05 (URL date): <https://www.sportschosun.com/football/2026-12-05/202612050100034060002441>
   > 대구는 5일 목동종합운동장에서 열린 서울 이랜드와의 '하나은행 K리그2 2026' 플레이오프에서 세라핌과 고재현의 연속골로 2대0으로 승리했다.
 
-## 13. J.LEAGUE: Chiba beat Kashima 3-2 in stoppage time
+## 13. F1: Hadjar storms to maiden F1 pole in Abu Dhabi finale
 
 - Status: CONFIRMED; place on page: brief
-- J.League, 2026/12/05 (Sat) 17:30: <https://www.jleague.jp/news/article/35540/>
-  > 90＋3分に同点に追いつかれるも、その2分後にホシャが値千金の決勝ゴールをマークし、3-2で接戦を制した。
-- Soccer King, Published 2026-12-05T15:01:32+09:00: <https://www.soccer-king.jp/news/japan/jl/20261205/2234831.html>
-  > 第18節が5日に行われ、ジェフユナイテッド千葉と鹿島アントラーズが対戦した。
+- Formula1.com, 2026-12-05T15:27:04Z: <https://www.formula1.com/en/latest/article/hadjar-storms-to-maiden-pole-position-in-abu-dhabi-from-antonelli-and-russell.srG9R9xWCP1eH8RNi216Q>
+  > Isack Hadjar has seized his maiden F1 pole position in Qualifying at the Abu Dhabi Grand Prix, the Frenchman going fastest during every session before sealing the P1 slot ahead of Kimi Antonelli and George Russell.
+- Autosport, Published Dec 5, 2026, 3:19 PM: <https://www.autosport.com/f1/news/f1-abu-dhabi-gp-qualifying-report/10880692/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS&utm_term=News&utm_content=uk>
+  > Red Bull's Isack Hadjar has claimed a magnificent maiden pole position in Formula 1, defeating 2026 world champion Kimi Antonelli at the Abu Dhabi Grand Prix season finale.
 
-## 14. CAMBODIA: UNCLOS panel to visit Cambodia and Thailand on 7-11 Dec
+## 14. WALTZ: Trump names UN Ambassador Mike Waltz as White House press secretary
 
-- Status: OFFICIAL; place on page: brief
-- Xinhua, PHNOM PENH, Dec. 5 (Xinhua); URL path 20261205: <http://chinaview.cn/20261205/fb08cf2225dc4c43988d621e76a18408/c.html>
-  > from Dec. 7 to 11, Cambodia's Ministry of Foreign Affairs and International Cooperation announced in a press release on Saturday.
-- KPS TV, 5 Dec 2026, 10:05 UTC+07:00: <https://www.kps-tv.com/en/news/detail/12002>
-  > This is according to a press release issued by Cambodia's Ministry of Foreign Affairs & International Cooperation on December 5, 2026.
+- Status: CONFIRMED; place on page: brief
+- CNN, 2026-12-05: <https://www.cnn.com/2026/12/05/politics/trump-names-mike-waltz-as-press-secretary?cid=external-feeds_iluminar_meta>
+  > “I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary, one of the most prestigious positions, anywhere in the World,” Trump posted on Truth Social.
+- The Daytona Beach News-Journal, 2026-12-05 (URL date): <https://www.news-journalonline.com/story/news/politics/2026/12/05/mike-waltz-trump-press-secretary-florida-house/93100941007/>
+  > President Donald Trump has appointed Mike Waltz, former Volusia-Flagler congressman, national security adviser, and current U.S. ambassador to the United Nations to be his latest White House press secretary, starting Jan. 1.
 
-## Left out (not this day's news)
+## 15. WBBL: Sixers win WBBL title by one wicket off the penultimate ball
+
+- Status: CONFIRMED; place on page: brief
+- cricket.com.au, 2026-12-05T12:02:00Z: <https://www.cricket.com.au/news/4619259/wbbl-12-coin-toss-sydney-sixers-perth-scorchers-final-ash-gardner-beth-mooney-final-thrilling-finish>
+  > Sydney Sixers have won the Weber WBBL|12 title in the most dramatic of circumstances, sneaking home in a low-scoring thriller against the Perth Scorchers with a ball remaining and just one wicket in hand.
+- ESPNcricinfo, 2026-12-05: <https://www.cricinfo.com/series/women-s-big-bash-league-2026-27-1543943/sydney-sixers-women-vs-perth-scorchers-women-final-1543986/match-report>
+  > Sydney Sixers scrambled over the line by one wicket with one ball to spare in a pulsating low-scoring WBBL 2026 final to secure their first title in nine years.
+
+## Left out (not this day's news, or not verifiable to the two-source rule)
 
 - the US F-16 crash itself (Fri 4 Dec; only Iran's claim is new)
 - missile attack on Kyiv (began Fri evening)
-- Waltz named press secretary (Fri night, US)
-- Malaysia-Singapore leaders' retreat: the two pages did not agree on what was signed and when.
-- Bitcoin's Saturday price: the two pages gave different levels.
-- Bangladesh border guard deployment: a routine daily update, not new.
+- John Bolton's prison sentence (handed down Fri 4 Dec, US)
+- Venezuela (Machado convoy): only wire re-posts could be opened; no two newsrooms' own pages verifiable.
+- NROL-132 launch: still scheduled, not flown by the refresh (target slipped to 21:00 UTC).
+- Doha Forum Sudan aid: second source was a rewrite of the first.
+- M6.1 Pacific quake: both sources cited the same USGS telemetry, no independent reporting.
