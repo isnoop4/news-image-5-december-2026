@@ -1,0 +1,277 @@
+{
+ "date": "2026-12-05",
+ "weekday": "Saturday",
+ "date_long": "5 December 2026",
+ "strap": "Tunnel fire kills 26 in China · Gunmen seize Pakistan mine camp · The Gambia votes",
+ "left_out": [
+  "US F-16 crash near Hormuz (Fri 4 Dec)",
+  "missile attack on Kyiv (began Fri evening)",
+  "Waltz named press secretary (Fri night, US)"
+ ],
+ "stories": [
+  {
+   "id": "fujian",
+   "slot": "lead",
+   "kicker": "China · Fujian",
+   "keyword": "CHINA",
+   "headline": "Truck fire in highway tunnel kills 26",
+   "deck": "A semi-trailer truck caught fire inside a highway tunnel in China's Fujian province overnight. The death toll rose to 26 on Saturday, state media said.",
+   "facts": [
+    "Death toll: 26, per Chinese authorities",
+    "Reported on Saturday by CCTV and Xinhua"
+   ],
+   "brief": "Tunnel truck fire kills 26",
+   "status": "OFFICIAL",
+   "art": "tunnel_fire",
+   "tag": "26 DEAD",
+   "figures": {"dead": "26"},
+   "figure_conflict": false,
+   "factcheck": "pass",
+   "event_date_utc": "2026-12-05",
+   "sources": [
+    {"outlet": "Reuters", "url": "https://www.reuters.com/world/china/truck-fire-chinas-fujian-highway-tunnel-kills-26-people-cctv-reports-2026-12-05/", "page_date": "2026-12-05 (URL date)", "quote": "caught fire inside a highway tunnel along the Shenyang-Haikou Expressway in the southern province of Fujian late Friday night, state media CCTV reported on Saturday.", "main_subject": true, "own_page": true},
+    {"outlet": "Xinhua", "url": "http://chinaview.cn/20261205/a57d88654f08465abd466b0df9ec2546/c.html", "page_date": "FUZHOU, Dec. 5 (Xinhua); URL path 20261205", "quote": "The death toll from a vehicle fire inside a highway tunnel in east China's Fujian Province has risen to 26", "main_subject": true, "own_page": true}
+   ]
+  },
+  {
+   "id": "rekodiq",
+   "slot": "card",
+   "kicker": "Pakistan",
+   "keyword": "PAKISTAN",
+   "headline": "Gunmen attack mine camp and hold hostages",
+   "deck": "Five people were killed at the Reko Diq copper and gold project, authorities said.",
+   "brief": "Gunmen attack mine camp, hold hostages",
+   "status": "OFFICIAL",
+   "art": "mine",
+   "tag": "REKO DIQ",
+   "figures": {},
+   "figure_conflict": false,
+   "factcheck": "pass",
+   "event_date_utc": "2026-12-05",
+   "sources": [
+    {"outlet": "CNN", "url": "https://www.cnn.com/2026/12/04/asia/pakistan-hostage-balochistan-latam-intl", "page_date": "URL 2026/12/04 (US date); text dates the toll to Saturday", "quote": "killing five people, wounding 14 and taking three foreign nationals and 20 local workers hostage, authorities said on Saturday.", "main_subject": true, "own_page": true},
+    {"outlet": "AAP", "url": "https://aapnews.aap.com.au/news/militants-take-hostages-at-pakistan-mining-project", "page_date": "no stamp in text; carries an official statement dated 5 December 2026", "quote": "Four civilians and a member of Pakistan's security forces have been killed after gunmen attacked a camp at a copper and gold mining project", "main_subject": true, "own_page": true}
+   ]
+  },
+  {
+   "id": "hormuz",
+   "slot": "card",
+   "kicker": "Gulf",
+   "keyword": "HORMUZ",
+   "headline": "Iran says US F-16 was downed by friendly fire",
+   "deck": "Tehran's claim about Friday's crash is not confirmed by the US.",
+   "brief": "Iran says friendly fire downed US F-16",
+   "status": "CLAIM",
+   "art": "warplane",
+   "tag": "IRAN'S CLAIM",
+   "figures": {"jet": "F-16"},
+   "figure_conflict": false,
+   "factcheck": "pass",
+   "event_date_utc": "2026-12-05",
+   "sources": [
+    {"outlet": "Reuters", "url": "https://www.reuters.com/business/aerospace-defense/irans-military-blames-friendly-fire-us-f-16-crash-mehr-retracts-claim-iran-2026-12-05/", "page_date": "2026-12-05 (URL date)", "weekday_ok": true, "quote": "a US F-16 fighter jet that crashed near the Strait of Hormuz on Friday was mistakenly shot down by another US F-16.", "main_subject": true, "own_page": true},
+    {"outlet": "Xinhua", "url": "http://chinaview.cn/20261205/e39d2f9bc4664303a3f4c08723b52c10/c.html", "page_date": "TEHRAN, Dec. 5 (Xinhua); URL path 20261205", "quote": "U.S. F-16 fighter jet was shot down by a missile fired by another U.S. F-16 over the Strait of Hormuz, Iran's Press TV reported Saturday", "main_subject": true, "own_page": true}
+   ]
+  },
+  {
+   "id": "gambia",
+   "slot": "card",
+   "kicker": "West Africa",
+   "keyword": "THE GAMBIA",
+   "headline": "Gambians vote as Barrow seeks a third term",
+   "deck": "Voters drop marbles into drums. Results are expected on Sunday.",
+   "brief": "Voters choose a president; Barrow seeks third term",
+   "status": "CONFIRMED",
+   "art": "vote",
+   "tag": "ELECTION DAY",
+   "figures": {},
+   "figure_conflict": false,
+   "factcheck": "pass",
+   "event_date_utc": "2026-12-05",
+   "sources": [
+    {"outlet": "Reuters", "url": "https://www.reuters.com/world/africa/incumbent-barrow-seeks-third-term-gambia-votes-president-2026-12-05/", "page_date": "2026-12-05 (URL date)", "quote": "Gambians vote in a presidential election on Saturday, with incumbent", "main_subject": true, "own_page": true},
+    {"outlet": "News Central", "url": "https://newscentraltv.com/gambians-vote-as-barrow-seeks-third-term/", "page_date": "Published 2026-12-05T08:10:26+00:00", "quote": "Gambians cast ballots in a presidential election on Saturday, with incumbent Adama Barrow favoured to secure a third term", "main_subject": true, "own_page": true}
+   ]
+  },
+  {
+   "id": "hasan",
+   "slot": "card",
+   "kicker": "United States",
+   "keyword": "USA",
+   "headline": "Fort Hood gunman's execution set for Saturday",
+   "deck": "The US Army prepared to execute Nidal Hasan by firing squad.",
+   "brief": "Fort Hood gunman's execution set for Saturday",
+   "status": "SCHEDULED",
+   "art": "court",
+   "tag": "NOT YET CARRIED OUT",
+   "figures": {},
+   "figure_conflict": false,
+   "factcheck": "pass",
+   "event_date_utc": "2026-12-05",
+   "sources": [
+    {"outlet": "Reuters", "url": "https://www.reuters.com/world/us/us-army-prepares-execute-fort-hood-shooter-nidal-hasan-2026-12-05/", "page_date": "2026-12-05 (URL date)", "quote": "The US Army prepared on Saturday for a firing squad execution of Nidal Hasan, the former Army psychiatrist who killed 13 people at Fort Hood", "main_subject": true, "own_page": true},
+    {"outlet": "CNN", "url": "https://www.cnn.com/2026/12/04/politics/supreme-court-fort-hood-hasan", "page_date": "URL 2026/12/04 (US date); text says set for Saturday", "quote": "The execution of Nidal Hasan is set to go ahead on Saturday after a last-ditch bid to a district court to halt the execution", "main_subject": true, "own_page": true}
+   ]
+  },
+  {
+   "id": "odisha",
+   "slot": "card",
+   "kicker": "India",
+   "keyword": "INDIA",
+   "headline": "Toxic liquor death toll in Odisha rises to 37",
+   "deck": "More victims died in hospital on Saturday morning.",
+   "brief": "Odisha toxic liquor death toll rises to 37",
+   "status": "CONFIRMED",
+   "art": "hospital",
+   "tag": "37 DEAD",
+   "figures": {"dead": "37"},
+   "figure_conflict": false,
+   "factcheck": "pass",
+   "event_date_utc": "2026-12-05",
+   "sources": [
+    {"outlet": "Sambad", "url": "https://sambadenglish.com/latest-news/odisha-hooch-tragedy-death-toll-rises-to-37-fomepizole-injection-administered-to-victims-12867938", "page_date": "Published 2026-12-05T09:50:46+05:30", "quote": "has climbed to 37, with three more victims succumbing while undergoing treatment at SCB Medical College and Hospital in Kataka on Saturday morning.", "main_subject": true, "own_page": true},
+    {"outlet": "Utkal Daily", "url": "https://utkaldaily.com/news/odisha-hooch-tragedy-simulia-death-toll-reaches-37-accused-trader-dies-in-custody", "page_date": "Bhubaneswar, Dec 5 (UDN); Published 2026-12-05T05:32:47.000Z", "quote": "continues to claim lives, with the death toll climbing to 37 on Saturday.", "main_subject": true, "own_page": true}
+   ]
+  },
+  {
+   "id": "binance",
+   "slot": "card",
+   "kicker": "Technology · Money",
+   "keyword": "CRYPTO",
+   "headline": "Binance pledges $10 million for quantum-safe security",
+   "deck": "The exchange says the fund prepares crypto for new threats to encryption.",
+   "brief": "Binance pledges $10 million for quantum-safe security",
+   "status": "OFFICIAL",
+   "art": "chip",
+   "tag": "$10 MILLION",
+   "figures": {"fund": "$10 million (Reuters); no less than US$10 million (Binance)"},
+   "figure_conflict": false,
+   "factcheck": "pass",
+   "event_date_utc": "2026-12-05",
+   "sources": [
+    {"outlet": "Reuters", "url": "https://www.reuters.com/business/finance/binance-launches-10-million-program-help-crypto-prepare-ai-driven-encryption-2026-12-05/", "page_date": "2026-12-05 (URL date)", "quote": "Binance said on Saturday it has launched a $10 million program", "main_subject": true, "own_page": true},
+    {"outlet": "Binance", "url": "https://www.binance.com/en/support/announcement/detail/b22b2ee7892c40daa7033f7c9298955a", "page_date": "2026-12-05", "quote": "Binance is establishing a Post-Quantum Support Program with an initial commitment of no less than US$10 million", "main_subject": true, "own_page": true}
+   ]
+  },
+  {
+   "id": "swim",
+   "slot": "card",
+   "kicker": "Sport",
+   "keyword": "SWIMMING",
+   "headline": "Douglass sets short-course 50m freestyle record",
+   "deck": "The American swam 22.69 in the heats in Beijing.",
+   "brief": "Douglass sets 50m free record",
+   "status": "CONFIRMED",
+   "art": "swimmer",
+   "tag": "22.69",
+   "figures": {"time": "22.69", "event": "50m freestyle / 50 free"},
+   "figure_conflict": false,
+   "factcheck": "pass",
+   "event_date_utc": "2026-12-05",
+   "sources": [
+    {"outlet": "Swimming World", "url": "https://www.swimmingworldmagazine.com/news/world-short-course-champs-day-5-prelims-leon-marchand-agostina-heim-claim-400-im-top-seeds", "page_date": "Published 2026-12-05T03:26:47+00:00", "quote": "Kate Douglass sprinted to another short course world record, scorching a 50 free in 22.69, continuing her sensational week.", "main_subject": true, "own_page": true},
+    {"outlet": "State of Swimming", "url": "https://state-of-swimming.ghost.io/douglass-makes-it-wr-no23-to-break-a-snap-with-walsh-22-69/", "page_date": "December 05, 2026", "quote": "Kate Douglass set the 23rd World record of her career (all since December 2022) in the heats of the 50m freestyle at the WaterCube this morning", "main_subject": true, "own_page": true}
+   ]
+  },
+  {
+   "id": "ruto",
+   "slot": "card",
+   "kicker": "East Africa",
+   "keyword": "KENYA",
+   "headline": "Ruto begins a 10-day tour of Mt Kenya region",
+   "deck": "The president seeks to win back support in the region.",
+   "brief": "Ruto begins Mt Kenya tour",
+   "status": "CONFIRMED",
+   "art": "podium",
+   "tag": "10-DAY TOUR",
+   "figures": {"days": "10-day"},
+   "figure_conflict": false,
+   "factcheck": "pass",
+   "event_date_utc": "2026-12-05",
+   "sources": [
+    {"outlet": "Eastleigh Voice", "url": "https://eastleighvoice.co.ke/politics/431825/ruto-begins-mt-kenya-tour-in-fresh-bid-to-win-back-support-amid-uda-exodus", "page_date": "Published 2026-12-05T09:25:00+03:00", "quote": "President William Ruto begins a 10-day tour of the Mt Kenya region today, December 5", "main_subject": true, "own_page": true},
+    {"outlet": "Dawan Africa", "url": "https://www.dawan.africa/news/president-ruto-begins-10-day-mt-kenya-development-tour", "page_date": "Kenya, December 05, 2026", "quote": "President William Ruto has kicked off a 10-day development tour of the Mt Kenya region, beginning in Tharaka Nithi County on Saturday.", "main_subject": true, "own_page": true}
+   ]
+  },
+  {
+   "id": "golf",
+   "slot": "brief",
+   "keyword": "GOLF",
+   "headline": "Niemann leads Australian Open by four",
+   "brief": "Niemann leads Australian Open",
+   "status": "CONFIRMED",
+   "figures": {},
+   "figure_conflict": false,
+   "factcheck": "pass",
+   "event_date_utc": "2026-12-05",
+   "sources": [
+    {"outlet": "Reuters", "url": "https://www.reuters.com/sports/golf/niemann-increases-australian-open-lead-mcillroy-cards-another-69-2026-12-05/", "page_date": "2026-12-05 (URL date)", "quote": "Joaquin Niemann stretched his lead at the Australian Open on Saturday with a five-under-par 66 at Kingston Heath", "main_subject": true, "own_page": true},
+    {"outlet": "Sky Sports", "url": "https://www.skysports.com/golf/news/13620156/rory-mcilroy-shoots-round-of-69-at-australian-open-but-falls-further-behind-leader-joaquin-niemann", "page_date": "no stamp in text; text dates the round to Saturday", "quote": "He led by a stroke after 36 holes and increased that to four on Saturday with a hot putter.", "main_subject": true, "own_page": true}
+   ]
+  },
+  {
+   "id": "cricket",
+   "slot": "brief",
+   "keyword": "CRICKET",
+   "headline": "Victoria beat Queensland by an innings",
+   "brief": "Victoria win by an innings",
+   "status": "CONFIRMED",
+   "figures": {},
+   "figure_conflict": false,
+   "factcheck": "pass",
+   "event_date_utc": "2026-12-05",
+   "sources": [
+    {"outlet": "cricket.com.au", "url": "https://www.cricket.com.au/news/4619195", "page_date": "Published 2026-12-05T06:11:00Z", "quote": "The Bulls lost 14-163 on Saturday, after resuming their first innings on 6-98, then being forced to follow-on.", "main_subject": true, "own_page": true},
+    {"outlet": "ESPNcricinfo", "url": "https://www.cricinfo.com/series/sheffield-shield-2026-27-1544841/victoria-vs-queensland-17th-match-1544880/match-report-3", "page_date": "Published 2026-12-05T07:19:00Z", "quote": "beat Queensland 135 (Murphy 3-25, Perry 3-29) and 126 (Murphy 4-32) by an innings and 118 runs", "main_subject": true, "own_page": true}
+   ]
+  },
+  {
+   "id": "daegu",
+   "slot": "brief",
+   "keyword": "K LEAGUE",
+   "headline": "Daegu FC win promotion to K League 1",
+   "brief": "Daegu FC win promotion",
+   "status": "CONFIRMED",
+   "figures": {"league": "K League 1 (K리그1)"},
+   "figure_conflict": false,
+   "factcheck": "pass",
+   "event_date_utc": "2026-12-05",
+   "sources": [
+    {"outlet": "Xportsnews", "url": "https://www.xportsnews.com/article/2226380", "page_date": "Published 2026-12-05T18:25:10+09:00", "quote": "대구FC는 5일 목동종합운동장에서 열린 서울 이랜드 FC와의 하나은행 K리그2 2026 플레이오프 원정 경기에서 세라핌과 고재현의 연속 득점에 힘입어 2-0으로 승리했다.", "main_subject": true, "own_page": true},
+    {"outlet": "Sports Chosun", "url": "https://www.sportschosun.com/football/2026-12-05/202612050100034060002441", "page_date": "2026-12-05 (URL date)", "quote": "대구는 5일 목동종합운동장에서 열린 서울 이랜드와의 '하나은행 K리그2 2026' 플레이오프에서 세라핌과 고재현의 연속골로 2대0으로 승리했다.", "main_subject": true, "own_page": true}
+   ]
+  },
+  {
+   "id": "chiba",
+   "slot": "brief",
+   "keyword": "J.LEAGUE",
+   "headline": "Chiba beat Kashima 3-2 in stoppage time",
+   "brief": "Chiba beat Kashima 3-2",
+   "status": "CONFIRMED",
+   "figures": {"score": "3-2"},
+   "figure_conflict": false,
+   "factcheck": "pass",
+   "event_date_utc": "2026-12-05",
+   "sources": [
+    {"outlet": "J.League", "url": "https://www.jleague.jp/news/article/35540/", "page_date": "2026/12/05 (Sat) 17:30", "quote": "90＋3分に同点に追いつかれるも、その2分後にホシャが値千金の決勝ゴールをマークし、3-2で接戦を制した。", "main_subject": true, "own_page": true},
+    {"outlet": "Soccer King", "url": "https://www.soccer-king.jp/news/japan/jl/20261205/2234831.html", "page_date": "Published 2026-12-05T15:01:32+09:00", "quote": "第18節が5日に行われ、ジェフユナイテッド千葉と鹿島アントラーズが対戦した。", "main_subject": true, "own_page": true}
+   ]
+  },
+  {
+   "id": "unclos",
+   "slot": "brief",
+   "keyword": "CAMBODIA",
+   "headline": "UNCLOS panel to visit Cambodia and Thailand on 7-11 Dec",
+   "brief": "UNCLOS panel visit set",
+   "status": "OFFICIAL",
+   "figures": {"dates": "Dec. 7 to 11 (7-11 December)"},
+   "figure_conflict": false,
+   "factcheck": "pass",
+   "event_date_utc": "2026-12-05",
+   "sources": [
+    {"outlet": "Xinhua", "url": "http://chinaview.cn/20261205/fb08cf2225dc4c43988d621e76a18408/c.html", "page_date": "PHNOM PENH, Dec. 5 (Xinhua); URL path 20261205", "quote": "from Dec. 7 to 11, Cambodia's Ministry of Foreign Affairs and International Cooperation announced in a press release on Saturday.", "main_subject": true, "own_page": true},
+    {"outlet": "KPS TV", "url": "https://www.kps-tv.com/en/news/detail/12002", "page_date": "5 Dec 2026, 10:05 UTC+07:00", "quote": "This is according to a press release issued by Cambodia's Ministry of Foreign Affairs & International Cooperation on December 5, 2026.", "main_subject": true, "own_page": true}
+   ]
+  }
+ ]
+}
