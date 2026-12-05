@@ -149,7 +149,7 @@ def masthead(p, data, y0, date_px, strap, scenes_drawn=None):
     p.d.rectangle((0, 0, SIZE, 26), fill=t["band"])
     f = font(SANS_B, 13)
     p.text((14, 6), "THE WORLD IN ONE DAY", f, t["gold"])
-    right = "%d STORIES · %d DRAWN SCENES · TWO SOURCES EACH · TIMES UTC" % (len(stories), drawn)
+    right = "%d STORIES · %d DRAWN SCENES · TWO SOURCES EACH · DATES UTC" % (len(stories), drawn)
     p.text((SIZE - 14, 6), right, f, t["band_ink"], anchor="ra")
     date = "%s %s" % (data["weekday"], data["date_long"])
     for size in range(date_px, 40, -2):

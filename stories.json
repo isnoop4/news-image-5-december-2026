@@ -2,9 +2,9 @@
  "date": "2026-12-05",
  "weekday": "Saturday",
  "date_long": "5 December 2026",
- "strap": "Tunnel fire kills 26 in China · Gunmen seize Pakistan mine camp · The Gambia votes",
+ "strap": "Tunnel fire kills 26 in China · Gunmen attack Pakistan mine camp · The Gambia votes",
  "left_out": [
-  "US F-16 crash near Hormuz (Fri 4 Dec)",
+  "the US F-16 crash itself (Fri 4 Dec; only Iran's claim is new)",
   "missile attack on Kyiv (began Fri evening)",
   "Waltz named press secretary (Fri night, US)"
  ],
@@ -118,9 +118,9 @@
    "slot": "card",
    "kicker": "India",
    "keyword": "INDIA",
-   "headline": "Toxic liquor death toll in Odisha rises to 37",
+   "headline": "Spurious liquor death toll in Odisha rises to 37",
    "deck": "More victims died in hospital on Saturday morning.",
-   "brief": "Odisha toxic liquor death toll rises to 37",
+   "brief": "Odisha spurious liquor toll rises to 37",
    "status": "CONFIRMED",
    "art": "hospital",
    "tag": "37 DEAD",

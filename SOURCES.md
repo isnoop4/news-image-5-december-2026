@@ -43,7 +43,7 @@ Each passed a scripted source gate (`tools/source_gate.py`) and a separate pass/
 - CNN, URL 2026/12/04 (US date); text says set for Saturday: <https://www.cnn.com/2026/12/04/politics/supreme-court-fort-hood-hasan>
   > The execution of Nidal Hasan is set to go ahead on Saturday after a last-ditch bid to a district court to halt the execution
 
-## 6. INDIA: Toxic liquor death toll in Odisha rises to 37
+## 6. INDIA: Spurious liquor death toll in Odisha rises to 37
 
 - Status: CONFIRMED; place on page: card
 - Sambad, Published 2026-12-05T09:50:46+05:30: <https://sambadenglish.com/latest-news/odisha-hooch-tragedy-death-toll-rises-to-37-fomepizole-injection-administered-to-victims-12867938>
@@ -117,7 +117,7 @@ Each passed a scripted source gate (`tools/source_gate.py`) and a separate pass/
 
 ## Left out (not this day's news)
 
-- US F-16 crash near Hormuz (Fri 4 Dec)
+- the US F-16 crash itself (Fri 4 Dec; only Iran's claim is new)
 - missile attack on Kyiv (began Fri evening)
 - Waltz named press secretary (Fri night, US)
 - Malaysia-Singapore leaders' retreat: the two pages did not agree on what was signed and when.
